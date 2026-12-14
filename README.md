@@ -6,7 +6,7 @@ A library management app for students and librarians: discover books, manage boo
 
 ## Features
 
-**MVP** (demo before mid-term)
+**MVP**
 
 * Create, list, view, update and delete book records through REST APIs
 * Search and browse books
@@ -15,7 +15,7 @@ A library management app for students and librarians: discover books, manage boo
 * Input validation with clear error responses
 * Interactive API docs at `/docs`
 
-**Beta** (demo before final)
+**Beta** 
 
 * Sign up and log in with secure authentication
 * User profiles: view and update profile information
